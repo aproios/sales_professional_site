@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/hero-image.jpg";
+import heroImage from "@/assets/anna.png";
 
 const HeroSection = () => {
   return (
@@ -17,13 +17,13 @@ const HeroSection = () => {
           <div className="text-center lg:text-left space-y-8 animate-fade-in">
             <div className="space-y-4">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold">
-                <span className="block text-foreground">Closing Deals</span>
-                <span className="block text-neon-pink bg-gradient-to-r from-neon-pink to-[hsl(var(--neon-pink-dark))] bg-clip-text text-transparent">
-                  Building Revenue
+                <span className="block text-foreground">Anna Proios</span>
+                <span className="block text-neon-pink bg-gradient-to-r from-neon-pink to-[hsl(var(--neon-pink-dark))] bg-clip-text">
+                  Makes It Happen
                 </span>
               </h1>
               <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl">
-                SaaS Sales Professional with a proven track record of exceeding targets and driving exponential growth.
+                I'm a Sales Professional with a proven track record of exceeding targets and driving exponential customer experiences.
               </p>
             </div>
             
@@ -33,7 +33,7 @@ const HeroSection = () => {
                 size="lg" 
                 className="text-lg px-8 py-4 animate-glow-pulse"
               >
-                View My Results
+                See My Results
               </Button>
               <Button 
                 variant="neon-outline" 
@@ -47,8 +47,8 @@ const HeroSection = () => {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-6 pt-8">
               <div className="text-center lg:text-left">
-                <div className="text-3xl font-bold text-neon-pink">250%</div>
-                <div className="text-sm text-muted-foreground">Quota Attainment</div>
+                <div className="text-3xl font-bold text-neon-pink">156%</div>
+                <div className="text-sm text-muted-foreground">Annual Quota Attainment</div>
               </div>
               <div className="text-center lg:text-left">
                 <div className="text-3xl font-bold text-neon-pink">$2.5M+</div>
@@ -56,7 +56,7 @@ const HeroSection = () => {
               </div>
               <div className="text-center lg:text-left">
                 <div className="text-3xl font-bold text-neon-pink">95%</div>
-                <div className="text-sm text-muted-foreground">Client Retention</div>
+                <div className="text-sm text-muted-foreground">Customer Upsell</div>
               </div>
             </div>
           </div>
@@ -73,13 +73,13 @@ const HeroSection = () => {
             </div>
             
             {/* Floating achievement cards */}
-            <div className="absolute -top-6 -right-6 bg-card/90 backdrop-blur-sm rounded-2xl p-4 shadow-card animate-fade-in delay-700">
+            <div className="absolute -top-6 -right-6 bg-card/100 backdrop-blur-sm rounded-2xl p-4 shadow-card animate-fade-in delay-700">
               <div className="text-2xl font-bold text-neon-pink">Top 1%</div>
               <div className="text-sm text-muted-foreground">Sales Rep</div>
             </div>
             
-            <div className="absolute -bottom-6 -left-6 bg-card/90 backdrop-blur-sm rounded-2xl p-4 shadow-card animate-fade-in delay-1000">
-              <div className="text-2xl font-bold text-neon-pink">150+</div>
+            <div className="absolute -bottom-6 -left-6 bg-card/100 backdrop-blur-sm rounded-2xl p-4 shadow-card animate-fade-in delay-1000">
+              <div className="text-2xl font-bold text-neon-pink">100+</div>
               <div className="text-sm text-muted-foreground">Deals Closed</div>
             </div>
           </div>

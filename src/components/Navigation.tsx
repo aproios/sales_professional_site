@@ -40,8 +40,8 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="text-2xl font-bold">
-            <span className="text-foreground">Sales</span>
-            <span className="text-neon-pink">Pro</span>
+            <span className="text-foreground">Anna</span>
+            <span className="text-neon-pink">@GirlWhoSells</span>
           </div>
 
           {/* Desktop Navigation */}
